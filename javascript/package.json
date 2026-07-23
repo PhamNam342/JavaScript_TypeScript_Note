@@ -1,0 +1,14 @@
+{
+  "name": "javascript-mastery",
+  "version": "1.0.0",
+  "description": "Vietnamese JavaScript mastery notes and runnable examples.",
+  "main": "src/00-get-started/index.js",
+  "scripts": {
+    "start": "node src/00-get-started/index.js",
+    "check": "find src -name index.js -print0 | xargs -0 -n1 node --check"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
